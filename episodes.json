@@ -1,0 +1,114 @@
+[
+  {
+    "id": "s01e01",
+    "season": 1,
+    "episode": 1,
+    "title": "1. Bölüm — İlk Karşılaşma",
+    "subtitle": "Ankara'da yeni bir başlangıç",
+    "duration": 2521,
+    "quality": "1080p Full HD",
+    "streamUrl": "https://huggingface.co/datasets/utkubberkksds/dy-hd-stream/resolve/main/s01e01/video.mp4",
+    "posterUrl": "https://huggingface.co/datasets/utkubberkksds/dy-hd-stream/resolve/main/s01e01/poster.jpg",
+    "thumbnailsVtt": "https://huggingface.co/datasets/utkubberkksds/dy-hd-stream/resolve/main/s01e01/thumbs.vtt"
+  },
+  {
+    "id": "s01e02",
+    "season": 1,
+    "episode": 2,
+    "title": "2. Bölüm — Yıldızların Altında",
+    "subtitle": "Deniz Yıldızı 2. Bölüm",
+    "duration": 2842,
+    "quality": "720p AI HD",
+    "streamUrl": "https://huggingface.co/datasets/utkubberkksds/dy-hd-stream/resolve/main/s01e02/video.mp4",
+    "posterUrl": "https://huggingface.co/datasets/utkubberkksds/dy-hd-stream/resolve/main/s01e02/poster.jpg",
+    "thumbnailsVtt": "https://huggingface.co/datasets/utkubberkksds/dy-hd-stream/resolve/main/s01e02/thumbs.vtt"
+  },
+  {
+    "id": "s01e03",
+    "season": 1,
+    "episode": 3,
+    "title": "3. Bölüm — Yeni Yollar",
+    "subtitle": "R2 medya aktarımı hazırlanıyor",
+    "duration": 2700,
+    "quality": "720p HD",
+    "streamUrl": "",
+    "posterUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230E131E%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23151D2C%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22312%22%20fill%3D%22none%22%20stroke%3D%22%2394A8CC%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%2248%22%20y1%3D%22258%22%20x2%3D%22104%22%20y2%3D%22258%22%20stroke%3D%22%23C5A059%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2276%22%20fill%3D%22%238D97A8%22%20font-family%3D%22Inter%2Csans-serif%22%20font-size%3D%2214%22%20letter-spacing%3D%223%22%3ESEZON%2001%20%C2%B7%20AR%C5%9E%C4%B0V%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22228%22%20fill%3D%22%23F0F2F5%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2276%22%20font-weight%3D%22400%22%3E03%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22294%22%20fill%3D%22%2398A3B6%22%20font-family%3D%22Georgia%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3EDeniz%20Y%C4%B1ld%C4%B1z%C4%B1%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "s01e04",
+    "season": 1,
+    "episode": 4,
+    "title": "4. Bölüm — Saklı Sırlar",
+    "subtitle": "R2 medya aktarımı hazırlanıyor",
+    "duration": 2700,
+    "quality": "720p HD",
+    "streamUrl": "",
+    "posterUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230B1019%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23121926%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22312%22%20fill%3D%22none%22%20stroke%3D%22%2394A8CC%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%2248%22%20y1%3D%22258%22%20x2%3D%22104%22%20y2%3D%22258%22%20stroke%3D%22%23C5A059%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2276%22%20fill%3D%22%238D97A8%22%20font-family%3D%22Inter%2Csans-serif%22%20font-size%3D%2214%22%20letter-spacing%3D%223%22%3ESEZON%2001%20%C2%B7%20AR%C5%9E%C4%B0V%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22228%22%20fill%3D%22%23F0F2F5%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2276%22%20font-weight%3D%22400%22%3E04%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22294%22%20fill%3D%22%2398A3B6%22%20font-family%3D%22Georgia%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3EDeniz%20Y%C4%B1ld%C4%B1z%C4%B1%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "s01e05",
+    "season": 1,
+    "episode": 5,
+    "title": "5. Bölüm — Beklenmedik Karar",
+    "subtitle": "R2 medya aktarımı hazırlanıyor",
+    "duration": 2700,
+    "quality": "720p HD",
+    "streamUrl": "",
+    "posterUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230D131D%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23161F2F%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22312%22%20fill%3D%22none%22%20stroke%3D%22%2394A8CC%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%2248%22%20y1%3D%22258%22%20x2%3D%22104%22%20y2%3D%22258%22%20stroke%3D%22%23C5A059%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2276%22%20fill%3D%22%238D97A8%22%20font-family%3D%22Inter%2Csans-serif%22%20font-size%3D%2214%22%20letter-spacing%3D%223%22%3ESEZON%2001%20%C2%B7%20AR%C5%9E%C4%B0V%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22228%22%20fill%3D%22%23F0F2F5%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2276%22%20font-weight%3D%22400%22%3E05%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22294%22%20fill%3D%22%2398A3B6%22%20font-family%3D%22Georgia%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3EDeniz%20Y%C4%B1ld%C4%B1z%C4%B1%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "s01e06",
+    "season": 1,
+    "episode": 6,
+    "title": "6. Bölüm — Kalbin Sesi",
+    "subtitle": "R2 medya aktarımı hazırlanıyor",
+    "duration": 2700,
+    "quality": "720p HD",
+    "streamUrl": "",
+    "posterUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230D121C%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23141C2B%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22312%22%20fill%3D%22none%22%20stroke%3D%22%2394A8CC%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%2248%22%20y1%3D%22258%22%20x2%3D%22104%22%20y2%3D%22258%22%20stroke%3D%22%23C5A059%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2276%22%20fill%3D%22%238D97A8%22%20font-family%3D%22Inter%2Csans-serif%22%20font-size%3D%2214%22%20letter-spacing%3D%223%22%3ESEZON%2001%20%C2%B7%20AR%C5%9E%C4%B0V%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22228%22%20fill%3D%22%23F0F2F5%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2276%22%20font-weight%3D%22400%22%3E06%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22294%22%20fill%3D%22%2398A3B6%22%20font-family%3D%22Georgia%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3EDeniz%20Y%C4%B1ld%C4%B1z%C4%B1%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "s01e07",
+    "season": 1,
+    "episode": 7,
+    "title": "7. Bölüm — Gece Yarısı",
+    "subtitle": "R2 medya aktarımı hazırlanıyor",
+    "duration": 2700,
+    "quality": "720p HD",
+    "streamUrl": "",
+    "posterUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230C111B%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23131B28%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22312%22%20fill%3D%22none%22%20stroke%3D%22%2394A8CC%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%2248%22%20y1%3D%22258%22%20x2%3D%22104%22%20y2%3D%22258%22%20stroke%3D%22%23C5A059%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2276%22%20fill%3D%22%238D97A8%22%20font-family%3D%22Inter%2Csans-serif%22%20font-size%3D%2214%22%20letter-spacing%3D%223%22%3ESEZON%2001%20%C2%B7%20AR%C5%9E%C4%B0V%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22228%22%20fill%3D%22%23F0F2F5%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2276%22%20font-weight%3D%22400%22%3E07%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22294%22%20fill%3D%22%2398A3B6%22%20font-family%3D%22Georgia%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3EDeniz%20Y%C4%B1ld%C4%B1z%C4%B1%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "s01e08",
+    "season": 1,
+    "episode": 8,
+    "title": "8. Bölüm — Kırılma Noktası",
+    "subtitle": "R2 medya aktarımı hazırlanıyor",
+    "duration": 2700,
+    "quality": "720p HD",
+    "streamUrl": "",
+    "posterUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230E131E%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23151D2C%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22312%22%20fill%3D%22none%22%20stroke%3D%22%2394A8CC%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%2248%22%20y1%3D%22258%22%20x2%3D%22104%22%20y2%3D%22258%22%20stroke%3D%22%23C5A059%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2276%22%20fill%3D%22%238D97A8%22%20font-family%3D%22Inter%2Csans-serif%22%20font-size%3D%2214%22%20letter-spacing%3D%223%22%3ESEZON%2001%20%C2%B7%20AR%C5%9E%C4%B0V%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22228%22%20fill%3D%22%23F0F2F5%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2276%22%20font-weight%3D%22400%22%3E08%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22294%22%20fill%3D%22%2398A3B6%22%20font-family%3D%22Georgia%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3EDeniz%20Y%C4%B1ld%C4%B1z%C4%B1%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "s01e09",
+    "season": 1,
+    "episode": 9,
+    "title": "9. Bölüm — Uzak Ufuklar",
+    "subtitle": "R2 medya aktarımı hazırlanıyor",
+    "duration": 2700,
+    "quality": "720p HD",
+    "streamUrl": "",
+    "posterUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230B1019%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23121926%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22312%22%20fill%3D%22none%22%20stroke%3D%22%2394A8CC%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%2248%22%20y1%3D%22258%22%20x2%3D%22104%22%20y2%3D%22258%22%20stroke%3D%22%23C5A059%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2276%22%20fill%3D%22%238D97A8%22%20font-family%3D%22Inter%2Csans-serif%22%20font-size%3D%2214%22%20letter-spacing%3D%223%22%3ESEZON%2001%20%C2%B7%20AR%C5%9E%C4%B0V%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22228%22%20fill%3D%22%23F0F2F5%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2276%22%20font-weight%3D%22400%22%3E09%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22294%22%20fill%3D%22%2398A3B6%22%20font-family%3D%22Georgia%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3EDeniz%20Y%C4%B1ld%C4%B1z%C4%B1%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "s01e10",
+    "season": 1,
+    "episode": 10,
+    "title": "10. Bölüm — Deniz Yıldızı",
+    "subtitle": "R2 medya aktarımı hazırlanıyor",
+    "duration": 2700,
+    "quality": "720p HD",
+    "streamUrl": "",
+    "posterUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230D131D%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23161F2F%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22592%22%20height%3D%22312%22%20fill%3D%22none%22%20stroke%3D%22%2394A8CC%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%2248%22%20y1%3D%22258%22%20x2%3D%22104%22%20y2%3D%22258%22%20stroke%3D%22%23C5A059%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2276%22%20fill%3D%22%238D97A8%22%20font-family%3D%22Inter%2Csans-serif%22%20font-size%3D%2214%22%20letter-spacing%3D%223%22%3ESEZON%2001%20%C2%B7%20AR%C5%9E%C4%B0V%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22228%22%20fill%3D%22%23F0F2F5%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2276%22%20font-weight%3D%22400%22%3E10%3C%2Ftext%3E%3Ctext%20x%3D%2248%22%20y%3D%22294%22%20fill%3D%22%2398A3B6%22%20font-family%3D%22Georgia%2Cserif%22%20font-style%3D%22italic%22%20font-size%3D%2220%22%3EDeniz%20Y%C4%B1ld%C4%B1z%C4%B1%3C%2Ftext%3E%3C%2Fsvg%3E"
+  }
+]
