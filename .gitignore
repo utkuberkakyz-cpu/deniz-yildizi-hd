@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.vite/
+*.local
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.r2.env
+tmp/
+
+# Video / HLS media assets (never commit media files)
+*.mp4
+*.m3u8
+*.mkv
+*.mov
+*.avi
+*.webm
+hls/
+media/
+videos/
+public/**/*.ts
+seg_*.ts
+segment_*.ts

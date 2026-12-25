@@ -1,0 +1,20 @@
+{
+  "name": "deniz-yildizi-hd",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deniz Yıldızı HD — Ayça için özel sinema portalı",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "hls.js": "^1.5.18",
+    "lucide": "^0.469.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6"
+  }
+}
